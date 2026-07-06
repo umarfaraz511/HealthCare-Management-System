@@ -1,4 +1,10 @@
 # FARAZE HealthCare Management System
+<img width="960" height="442" alt="p1" src="https://github.com/user-attachments/assets/b8cd62fd-d221-417a-9186-a69102495ae4" />
+<img width="959" height="437" alt="p2" src="https://github.com/user-attachments/assets/19f37998-7fb1-4e26-8c67-d4478ecb57ed" />
+<img width="958" height="448" alt="P3" src="https://github.com/user-attachments/assets/aa195458-faa0-4fdf-a236-2122e6dfabce" />
+
+<img width="960" height="440" alt="P4" src="https://github.com/user-attachments/assets/f90093cc-16ca-48fc-82de-4fa2c7da83b8" />
+<img width="959" height="443" alt="P5" src="https://github.com/user-attachments/assets/1bcb40f8-a3a8-465a-9265-5a4cec937a3d" />
 
 A full patient records system: patient registration with a unique Patient ID,
 disease-driven dynamic report forms, scan/file uploads (MRI, CT, X-Ray, lab
